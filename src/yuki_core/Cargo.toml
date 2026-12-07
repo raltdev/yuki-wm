@@ -4,6 +4,3 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-popout = "0.1.1"
-windows = "0.101.0"
-windows-sys = "0.101.0"
