@@ -4,11 +4,8 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-app_window = {
-    version = "^0.3.5"
-}
+app_window = "^0.3.5"
 pollster = "1.0.3"
-tokio = "1.54.1"
 
 windows = {
     version = "0.62.2",
@@ -34,3 +31,4 @@ windows = {
         "Win32_System_LibraryLoader",
     ] 
 }
+winit = "0.30.13"

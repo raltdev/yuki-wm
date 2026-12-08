@@ -16,6 +16,7 @@ Every guide maps directly to the phases in [`implementation_plan.md`](../impleme
 | [`04-dwm-aesthetics-and-cloaking.md`](./04-dwm-aesthetics-and-cloaking.md) | `DwmGetWindowAttribute` / `DwmSetWindowAttribute`, cloaking, rounded corners, border overlay, `DwmFlush` animations | Phase 3, 5 |
 | [`05-ipc-and-shell-apis.md`](./05-ipc-and-shell-apis.md) | Named Pipes IPC, `CREATE_NO_WINDOW`, `SHAppBarMessage`, WASAPI Core Audio, WinRT Media/Notifications, Wallpaper | Phase 4, 4.5, 6 |
 | [`06-security-uipi-and-explorer.md`](./06-security-uipi-and-explorer.md) | UIPI & elevation (`uiAccess`), hiding/replacing `explorer.exe`, `Shell_TrayWnd`, emergency recovery | Phase 7 |
+| [`07-rust-crates-and-modules.md`](./07-rust-crates-and-modules.md) | Rust crates vs. modules cheat sheet: creating library crates, path dependencies, workspaces, and `mod` declarations | Reference |
 
 ---
 
